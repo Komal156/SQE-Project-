@@ -1,0 +1,5 @@
+"DESCRIPTION","DURATION IN MS","NAME","PARENT SUITE","START TIME","STATUS","STOP TIME","SUB SUITE","SUITE","TEST CLASS","TEST METHOD"
+"  I want to register new users using external data.","19743","Register a user with Excel Data","","2025-12-05","passed","2025-12-05","","User Registration","Register a user with Excel Data",""
+"  I want to search for products","17081","Search for a Product","","2025-12-05","passed","2025-12-05","","Product Interactions","Search for a Product",""
+"  I want to subscribe to the newsletter","6473","Verify Subscription in home page","","2025-12-05","passed","2025-12-05","","Subscription Functionality","Verify Subscription in home page",""
+"  I want to register new users using external data.","12836","Register a user with Excel Data","","2025-12-05","passed","2025-12-05","","User Registration","Register a user with Excel Data",""
